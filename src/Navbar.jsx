@@ -43,6 +43,8 @@ export default function Navbar() {
     };
 
     const NAV_ITEMS = [
+        { label: 'Shot Tracker', href: '/shots', requiresAuth: true },
+        { label: 'Optimizer', href: '/optimize', requiresAuth: true },
         { label: 'Feedback', href: '/feedback', requiresAuth: false },
         ...(user?.isAdmin ? [{ label: 'Admin', href: '/admin', requiresAuth: true }] : [])
     ];

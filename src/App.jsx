@@ -16,6 +16,8 @@ import { BottomNavigationBar } from './BottomNavigationBar';
 const Admin = lazy(() => import('./Admin'));
 const Feedback = lazy(() => import('./Feedback'));
 const Docs = lazy(() => import('./Docs'));
+const ShotTracker = lazy(() => import('./ShotTracker'));
+const Optimizer = lazy(() => import('./Optimizer'));
 
 export const API_URL = import.meta.env.DEV ? 'http://localhost:3000' : 'https://lmoptimizer.pro';
 export const UserContext = createContext(null);
@@ -82,7 +84,8 @@ function App() {
                                         <Routes>
                                             <Route path="/" element={<Landing />} />
                                             <Route path="/research" element={<Landing />} />
-                                            
+                                            <Route path="/shots" element={<ShotTracker />} />
+                                            <Route path="/optimize" element={<Optimizer />} />
                                             <Route path="/privacy" element={<Privacy />} />
                                             <Route path="/terms" element={<Terms />} />
                                             <Route path="/login" element={<Login />} />
