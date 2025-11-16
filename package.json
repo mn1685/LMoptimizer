@@ -1,9 +1,9 @@
 {
-    "name": "boiler",
+    "name": "lmoptimizer",
     "version": "1.0.0",
     "private": true,
     "type": "module",
-    "description": "Boiler",
+    "description": "LMoptimizer",
     "scripts": {
         "dev": "vite",
         "build": "vite build",
